@@ -15,5 +15,5 @@ jobs:
       - uses: RchrdAriza/samsara-exe@v1
         with:
           palette: vapor
-          max_repos: 3
+          max_repos: 5
           timezone: "America/Bogota"
