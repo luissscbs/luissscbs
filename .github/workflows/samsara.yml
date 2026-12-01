@@ -14,6 +14,7 @@ jobs:
     steps:
       - uses: RchrdAriza/samsara-exe@v1
         with:
+          layout: landscape
           palette: vapor
           max_repos: 5
           timezone: "America/Bogota"
